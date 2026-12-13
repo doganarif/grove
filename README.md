@@ -1,3 +1,5 @@
+![grove — A terminal interface for Git worktrees](.github/cover.png)
+
 ```
                            
   ┌──────────────────────┐
